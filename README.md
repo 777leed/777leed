@@ -1,18 +1,21 @@
-# Hi there 👋, Khalid here AKA Leed!.
+# Leed.
 
-<img align="left" width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=777leed&layout=compact"/>
-<br>
-<br>
-<br>
-<div style="width: auto; margin-left: auto; margin-right: auto">
-<img align="left" src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white"/>
-<img align="left" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white"/>
-<img align="left" src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white"/>
-<img align="left" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-<img align="left" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-<img align="left" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-<img align="left" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
+**Design & software development**  
+Khalid · Morocco · [khxlid.cv ↗](https://khxlid.cv)
 
-</div>
+---
 
+I design interfaces and build software for the web and mobile, with a particular interest in typography, minimalism and the details that make things feel right.
 
+Beyond development, I work with AI evaluation, experiment with automation and make music.
+
+## Toolkit
+
+**Design** — Figma · UI/UX  
+**Web** — React · Next.js · TypeScript · Tailwind CSS  
+**Mobile** — Flutter · Dart  
+**Backend & data** — Laravel · Firebase · MySQL · Python
+
+## Currently exploring
+
+AI tooling, workflow automation and creative software.
