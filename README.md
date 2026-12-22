@@ -21,10 +21,3 @@ Beyond development, I work with AI evaluation, experiment with automation and ma
 ## Currently exploring
 
 AI tooling, workflow automation and creative software.
-
-## GitHub
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=777leed&include_all_commits=true&hide=prs,issues,contribs&hide_rank=true&hide_title=true&show_icons=true&hide_border=true&bg_color=00000000&theme=github_dark&title_color=e6edf3&icon_color=8b949e&text_color=e6edf3">
-  <img width="325" alt="Total stars earned and all-time commits" src="https://github-readme-stats.vercel.app/api?username=777leed&include_all_commits=true&hide=prs,issues,contribs&hide_rank=true&hide_title=true&show_icons=true&hide_border=true&bg_color=00000000&title_color=24292f&icon_color=57606a&text_color=24292f">
-</picture>
